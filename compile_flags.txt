@@ -1,5 +1,5 @@
 -xc
 -Wall
 -Wextra
--std=c99
+-std=c23
 -Wpedantic

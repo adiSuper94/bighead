@@ -1,3 +1,4 @@
+#define BIGHEAD_IMP
 #include "bighead.h"
 #include <string.h>
 
